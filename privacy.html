@@ -29,19 +29,20 @@
         <h1>Privacy Policy</h1>
         <p class="meta">
           For Brick Rivals, Daisy Grid, Pour Palette, Word Grove, Woolly Logic, Truth &amp; Lies and SkyShot by
-          Noctizzle, on Android, iPhone and iPad · Effective 12 November 2026
+          Noctizzle, on Android, iPhone and iPad · Effective 1 December 2026 (SkyShot's online play and ads are new; the rest
+          is unchanged since 12 November 2026)
         </p>
 
         <div class="note">
           <p><strong>The short version</strong></p>
           <ul>
             <li>
-              The games never ask for your name, email address, phone number or a password. None of them ask for access
+              The games never ask for your real name, email address, phone number or a password. None of them ask for access
               to your contacts, photos, files, camera, microphone or location.
             </li>
             <li>Your progress and coins are saved on your phone.</li>
             <li>
-              Every game except SkyShot shows ads from Google AdMob. Google collects device and usage information to show and measure
+              Every game shows ads from Google AdMob (SkyShot from version 1.0.1). Google collects device and usage information to show and measure
               ads and, where the law requires it, the game asks for your consent first. See
               <a href="https://business.safety.google/privacy/">Google's business data responsibility site</a>.
             </li>
@@ -52,6 +53,12 @@
               recording of your recent ranked duels (including ranked BOT duels that counted for trophies) as a "ghost"
               (and a run you share by link). You can delete the profile in the game at any time, and it is deleted
               automatically within 30 days of the last time the game connected to it.
+            </li>
+            <li>
+              SkyShot only goes online if you tap Play Online (from version 1.0.1). It then uses an anonymous online
+              profile (not linked to your real name, email or phone number) with your pilot's name and look. Other
+              players see your pilot name, look, rig and rank. You can delete the profile in the game at any time, and it
+              is deleted automatically 30 days after you last play online.
             </li>
           </ul>
         </div>
@@ -150,12 +157,12 @@
               </tr>
               <tr>
                 <td>SkyShot (SkyShot: Valkyrie in the stores)</td>
-                <td>No</td>
-                <td>No</td>
+                <td>Yes, from version 1.0.1</td>
+                <td>Only if you choose Play Online (from version 1.0.1)</td>
                 <td>
                   Story stars and progress, level, XP and Sky Shells, unlocked and worn looks, pilot name and look, Quick
                   Battle setup, settings, feats, stats, event progress; a second small file with the date you first
-                  opened the game and match counters (kept for a possible future ad update)
+                  opened the game and match counters used to space out ads; if you play online, your online sign-in
                 </td>
               </tr>
             </tbody>
@@ -243,17 +250,127 @@
 
         <h3 id="skyshot">SkyShot</h3>
         <p>
-          <strong>SkyShot: Valkyrie</strong> (SkyShot on your home screen) shows no ads, has no account or online
-          profile, and we run no server for it. It sells nothing. It makes no network connections of its own: the
-          <em>Privacy policy</em> and <em>Email us</em> buttons in Settings → About open your device's browser and mail
-          app, and only if you tap them. Saves your progress on your device (<a href="#on-your-phone">section 3</a>).
+          <strong>SkyShot: Valkyrie</strong> (SkyShot on your home screen) sells nothing. From version 1.0.1 it shows
+          Google AdMob ads (<a href="#skyshot-ads">see below</a>). Story, Quick Battle against bots and Practice work
+          without going online, and saves your progress on your device (<a
+            href="#on-your-phone"
+            >section 3</a
+          >). The <em>Privacy policy</em> and <em>Email us</em> buttons in Settings → About open your device's browser
+          and mail app, and only if you tap them.
+        </p>
+        <p id="skyshot-ads">
+          <strong>Ads</strong> (from version 1.0.1) are shown by Google AdMob: an occasional full-screen ad as you leave
+          the results after a match (never during a battle) and, if you choose, a video that doubles the Sky Shells you
+          won. There are no banner ads. When the game requests ads, Google's Mobile Ads software collects your
+          device's advertising ID (on iPhone or iPad, the advertising identifier (IDFA) only if you allow tracking, and
+          the identifier for vendors), basic device and app information such as the model, operating system and
+          language, your IP address, which may be used to estimate your approximate location, your interactions with
+          ads (such as views and taps) and diagnostic information about how the app and the ads perform. Google uses it
+          to show and measure ads, for analytics and to prevent fraud, as described in
+          <a href="#ads">section 4</a> and in
+          <a href="https://policies.google.com/technologies/partner-sites"
+            >How Google uses information from sites or apps that use its services</a
+          >. In the UK, the European Economic Area and Switzerland, SkyShot shows Google's consent message the first
+          time it opens, before any ads load; in US states with privacy laws, Google's message for those states
+          applies. On iPhone and iPad, SkyShot then shows Google's short explanation and Apple's App Tracking
+          Transparency request on the first launch, before any ads load; the game plays the same whichever you choose.
+          To change your choice, tap <strong>Privacy options</strong> in the game's Settings (it appears where the law
+          requires it), reset or delete your advertising ID in your phone's settings, or on iPhone and iPad go to
+          <em>Settings → Privacy &amp; Security → Tracking</em>. SkyShot's online profile is separate: it never includes
+          your advertising ID or location.
+        </p>
+        <p id="skyshot-online">
+          <strong>Online play</strong> (from version 1.0.1) uses Supabase, a database service that stores the
+          information below on our behalf. SkyShot only goes online when you tap <em>Play Online</em> on the title
+          screen. It then signs in to an anonymous online profile at once: you don't enter an email address or a
+          password, and we don't ask for your real name. Your online profile takes the name you gave your pilot (3 to
+          12 letters, numbers and spaces, checked against a filter of offensive words), or "Pilot" and a number if that
+          name is taken. Other players see it, so don't use your real name. You can change it on the online profile
+          screen, at most once a week. Online you can play Ranked 1v1, Quick Matches (1v1, 2v2 or 3v3; empty seats are
+          filled by computer players clearly labelled "Bot"), Private Rooms joined with a 5-letter code, and parties of
+          up to three friends joined with a code. The only chat is eight fixed quick-chat lines (such as "Good luck!"
+          and "GG") in a party; there is no typed chat.
+        </p>
+        <p><strong>What is stored on the server</strong></p>
+        <ul>
+          <li>a random ID for your anonymous sign-in, and when your profile was created and when you last played online;</li>
+          <li>
+            your pilot name (and when you last changed it), your pilot's look (skin tone, hair, eyes, headwear and the
+            other looks you wear) and the rig you fly with its paints and trails;
+          </li>
+          <li>
+            your rank: your rating and how sure it is, your tier, placement matches left, ranked games and wins, your best
+            tier this season, and a history of how each ranked match changed your rating;
+          </li>
+          <li>
+            your weekly league: your league (Cloud to Aurora), your group, your points, matches and place each week, and
+            any cosmetic rewards you earned from your rank or league;
+          </li>
+          <li>
+            your online matches: the mode, format and arena, who played in each seat (pilot name, look, rig and team), the
+            result, rating and league-point changes, your KOs, damage dealt and turns, and the turn-by-turn log of every
+            shot (how each rig moved, aimed and fired) with check codes that make sure every device saw the same match;
+          </li>
+          <li>
+            while you search for a match, a matchmaking entry with your rig, rating, mode and format and the version of
+            the game's match rules (so you only meet players on the same rules), and when your search began and last
+            checked in;
+          </li>
+          <li>
+            while you are in a party or a Private Room: its code, who is in it, who leads, each member's rig and whether
+            they are ready, and why a search was cancelled (with the name of the member who cancelled it); and a record
+            of each wrong code you try, to stop code guessing;
+          </li>
+          <li>whether your device is an iPhone or iPad, or an Android device (the word "ios" or "android", nothing more).</li>
+        </ul>
+        <p>
+          Your profile and match records don't include your advertising ID, device ID, location or contact details.
+          Separately, Supabase's sign-in service keeps a record of your current sign-in session, including the IP
+          address and device information used to sign in, and short-lived technical logs for security and
+          troubleshooting (see <a href="#retention">section 10</a>). We don't use your IP address to work out where you
+          are.
+        </p>
+        <p><strong>Who can see it</strong></p>
+        <ul>
+          <li>
+            <strong>In a match</strong>, every player sees each pilot's name, look and rig. During the match the devices
+            exchange each turn's moves and shots, and the check codes, through Supabase; those live messages aren't
+            stored apart from the match log above.
+          </li>
+          <li>
+            <strong>In a party</strong>, members see each other's pilot name, look, rig, rank tier and whether they are
+            ready, and the quick-chat lines they send. You can mute a member's quick chat on your device, and the leader
+            can remove a member.
+          </li>
+          <li>
+            <strong>Weekly league</strong>: the players in your league group (up to 30) see your pilot name, points and
+            place.
+          </li>
+          <li>Your match history and rating history are shown only to you.</li>
+        </ul>
+        <p id="skyshot-delete"><strong>Deleting your SkyShot online profile</strong></p>
+        <p>
+          In SkyShot, tap <em>Play Online</em> on the title screen, then the round profile button at the top of the
+          screen. Tap <strong>Delete account</strong>, then confirm with <strong>Delete forever</strong>. The game shows
+          "Online account deleted". This deletes your anonymous sign-in and its session record, your profile (pilot
+          name and look), your rank and rating history, your league places and points, your rewards record, your
+          matchmaking entries and your party membership straight away. In matches you played with other people, your
+          seat stays in their records, but it is renamed "Pilot", loses your look and is no longer linked to you. Your
+          progress, unlocks and looks on your device are kept.
         </p>
         <p>
-          The pilot name you choose is saved only on your device. Nobody else sees it, and it is never sent to us.
+          Your profile is also deleted automatically, the same way, 30 days after you last played online (opening Play
+          Online counts). If you uninstall the game or clear its storage it can't connect any more, so you don't need to
+          do anything. If you can't open the game, email
+          <a href="mailto:noctizzle@gmail.com?subject=Delete%20my%20SkyShot%20online%20profile">noctizzle@gmail.com</a>
+          with your pilot name and we will delete the profile within 30 days. SkyShot doesn't offer linking a profile to
+          Apple or Google yet; if a future version does, a linked profile will be kept until 12 months after you last
+          play online, and we will update this page first.
         </p>
         <p>
-          A future update may add online play or ads. If it does, we will update this section before that update is
-          released, and the game will ask for any consent the law requires.
+          <strong>Where it is stored.</strong> SkyShot's online database is stored on Amazon Web Services servers in the
+          European Union. Supabase's short-lived technical logs, which can include IP addresses, may be processed in the
+          United States (see <a href="#transfers">section 9</a>).
         </p>
 
         <h2 id="on-your-phone">3. Information saved on your phone</h2>
@@ -411,16 +528,19 @@
           looks you have unlocked and the ones you wear, your pilot's name and look, your Quick Battle setup, your
           settings (sound, music, vibration, left-handed controls, battery saver, text size and comfort options), your
           feats and play statistics, event progress and which tips you have seen. A second small file keeps the date
-          you first opened the game and a few match counters; the game has no ads today, and these would only be
-          used to space out ads if a future update adds them. Neither file is ever sent to us. On Android neither file
-          is included in the backup to your Google account. On iPhone and iPad they are part of your device's own
+          you first opened the game and a few match and ad counters, used to space out ads (from version 1.0.1).
+          Neither file is sent to us, apart from your pilot's name
+          and look and your rig's looks when you play online (<a href="#skyshot-online">section 2, SkyShot</a>). If you
+          play online, a third small file keeps your online sign-in (a random ID and the codes that keep you signed in).
+          On Android no file is included in the backup to your Google account. On iPhone and iPad they are part of your
+          device's own
           iCloud or computer backup if you have that turned on, like any app's data. They stay on your device until you
           clear the game's storage, delete the app or uninstall the game (<em>Settings → Reset progress</em> in the
           game clears your progress).
         </p>
         <p>
-          Apart from what Brick Rivals sends when you play online (<a href="#brick-brawl-online">section 5</a>), this
-          information isn't sent to us. Depending on your settings, Android may include it in your phone's backup to
+          Apart from what Brick Rivals and SkyShot send when you play online (<a href="#brick-brawl-online">section 5</a>
+          and <a href="#skyshot-online">section 2, SkyShot</a>), this information isn't sent to us. Depending on your settings, Android may include it in your phone's backup to
           your Google account. It stays on your phone until you clear the game's storage (in your phone's
           <em>Settings app → Apps → the game → Storage</em>) or uninstall the game. On iPhone, depending on your
           settings, iOS may include the game's saved progress in your iCloud or computer backup. It stays on your iPhone
@@ -433,7 +553,10 @@
           ends) and optional reward videos that you choose to watch for a bonus. The ads are served by Google AdMob, a
           service of Google.
         </p>
-        <p>SkyShot shows no ads, so this section doesn't apply to it.</p>
+        <p>
+          SkyShot shows ads from version 1.0.1: only full-screen ads as you leave the results after a match and
+          optional reward videos, with no banners (<a href="#skyshot-ads">section 2, SkyShot</a>).
+        </p>
         <h3>What Google collects</h3>
         <p>When the game requests ads, Google's Mobile Ads software in the game collects:</p>
         <ul>
@@ -493,6 +616,10 @@
           players see it when the game opens; always before any ads load. In Truth &amp; Lies, on a new install, the
           check with Google happens at that same moment.
         </p>
+        <p>
+          SkyShot (from version 1.0.1) shows it the first time it opens, before any ads load; returning players see it
+          when the game opens, if it is needed.
+        </p>
         <h3 id="tracking-on-iphone">Tracking on iPhone</h3>
         <p>
           Before Google's ads may use your iPhone's advertising identifier (IDFA), Brick Rivals asks for your permission
@@ -520,12 +647,19 @@
           message where that applies, and the game plays the same whichever you choose. You can change it at any time in
           Settings → Privacy &amp; Security → Tracking.
         </p>
+        <p>
+          SkyShot on iPhone and iPad (from version 1.0.1) asks for the same permission the first time it opens, after
+          Google's consent message where that applies and a short explanation from Google, and before any ads load. The
+          game plays the same whichever you choose. You can change it at any time in Settings → Privacy &amp; Security →
+          Tracking.
+        </p>
         <h3>Changing your choice</h3>
         <ul>
           <li>
             Where the law requires it, a <strong>Privacy Choices</strong> button appears in the game's Settings (tap the
-            gear icon). Use it to change or withdraw your consent at any time. Withdrawing consent stops future use, but
-            doesn't change anything that happened before you withdrew it.
+            gear icon; in SkyShot it is called <strong>Privacy options</strong>). Use it to change or withdraw your
+            consent at any time. Withdrawing consent stops future use, but doesn't change anything that happened before
+            you withdrew it.
           </li>
           <li>
             You can reset or delete your advertising ID in your phone's Settings app (usually
@@ -538,7 +672,8 @@
         <p>
           In US states with privacy laws, ads may be personalised unless you opt out. Under some of these laws,
           personalised advertising may count as "selling" or "sharing" personal information, or as "targeted
-          advertising". To opt out, tap <strong>Privacy Choices</strong> in the game's Settings and choose to opt out.
+          advertising". To opt out, tap <strong>Privacy Choices</strong> (<strong>Privacy options</strong> in SkyShot) in the
+          game's Settings and choose to opt out.
           Google then shows you only non-personalised ads in that game.
         </p>
         <h3>Ad content</h3>
@@ -762,6 +897,17 @@
                 </td>
               </tr>
               <tr>
+                <td>
+                  SkyShot's online matches, matchmaking, ranks, weekly leagues, parties and Private Rooms, the name
+                  filter, and keeping them fair
+                </td>
+                <td><a href="#skyshot-online">Section 2, SkyShot</a></td>
+                <td>
+                  Our legitimate interests in running fair online play for players who choose it. Your profile has no
+                  contact details, and you can delete it at any time.
+                </td>
+              </tr>
+              <tr>
                 <td>Checking for, selling and restoring Remove Ads</td>
                 <td><a href="#purchases">Section 6</a></td>
                 <td>
@@ -797,7 +943,8 @@
           You don't have to give us any personal information, and no law or contract requires you to. Ads keep the games
           free: if you decline personalised ads, you still see non-personalised ads and can play everything. Brick
           Rivals's online profile is needed only for ranked duels and the global leaderboards; without it you can still
-          play arcade mode and practice duels.
+          play arcade mode and practice duels. SkyShot's online profile is needed only for Play Online; without it you
+          can still play Story, Quick Battle against bots and Practice.
         </p>
         <p>
           We don't make decisions about you based only on automated processing that have legal or similarly significant
@@ -839,7 +986,9 @@
               </tr>
               <tr>
                 <td>Supabase, Inc.</td>
-                <td>Hosts Brick Rivals's online database and relays live duel messages</td>
+                <td>
+                  Hosts Brick Rivals's and SkyShot's online databases and relays live duel, match and party messages
+                </td>
                 <td>
                   Our processor, under its data processing terms ·
                   <a href="https://supabase.com/privacy">privacy policy</a>
@@ -868,13 +1017,18 @@
                 <td>See leaderboard and duel information (<a href="#brick-brawl-online">section 5</a>)</td>
                 <td>—</td>
               </tr>
+              <tr>
+                <td>Other SkyShot players</td>
+                <td>See match, party and league information (<a href="#skyshot-online">section 2, SkyShot</a>)</td>
+                <td>—</td>
+              </tr>
             </tbody>
           </table>
         </div>
         <p>
           <strong>Apple.</strong> On iPhone, you get Brick Rivals from Apple's App Store. You get Word Grove there too.
           Daisy Grid is there as well, for iPhone and iPad. So is Woolly Logic. So is Truth &amp; Lies, for iPhone and
-          iPad. Apple handles the download, updates and any rating or review you leave, under its own
+          iPad, and so is SkyShot. Apple handles the download, updates and any rating or review you leave, under its own
           <a href="https://www.apple.com/legal/privacy/">privacy policy</a>, and Word Grove's Game Center scores and
           achievements if you sign in to Game Center (<a href="#word-grove">section 2</a>). If you have chosen in your
           iPhone's or iPad's settings to share analytics with app developers, Apple gives us crash reports and
@@ -890,7 +1044,8 @@
         <h2 id="transfers">9. International transfers</h2>
         <p>
           Brick Rivals's online database is hosted in London. The UK is covered by an EU adequacy decision, so
-          information from players in the European Economic Area can be stored there without extra safeguards. Google,
+          information from players in the European Economic Area can be stored there without extra safeguards.
+          SkyShot's online database is hosted in the European Union, which the UK recognises as adequate. Google,
           Apple, Supabase and RevenueCat are based in the United States and may process information there or elsewhere.
         </p>
         <p>
@@ -964,6 +1119,35 @@
                 <td>15 days after you last opened a run on that board, or until the profile is deleted</td>
               </tr>
               <tr>
+                <td>
+                  SkyShot online profile (pilot name and look, rank, rating history, league places, rewards record) and
+                  its sign-in session record
+                </td>
+                <td>
+                  Until you delete it in the game, or automatically 30 days after you last play online (12 months for a
+                  profile linked to Apple or Google, which SkyShot doesn't offer yet)
+                </td>
+              </tr>
+              <tr>
+                <td>SkyShot online matches (who played, rigs, looks, results)</td>
+                <td>
+                  180 days after the match ends. If you delete your profile first, your seat stays in other players'
+                  matches renamed "Pilot", without your look and not linked to you
+                </td>
+              </tr>
+              <tr>
+                <td>SkyShot turn-by-turn match logs and check codes</td>
+                <td>14 days after the match ends</td>
+              </tr>
+              <tr>
+                <td>SkyShot matchmaking entries, parties and code-guessing records</td>
+                <td>
+                  A matchmaking entry lapses a minute after your game stops checking in and is deleted within a day; a
+                  party closes two hours after its members were last seen and is deleted a day later; code-guessing
+                  records go after a day
+                </td>
+              </tr>
+              <tr>
                 <td>Supabase technical logs and database backups</td>
                 <td>Up to 7 days</td>
               </tr>
@@ -994,7 +1178,9 @@
           Information sent between the games and Google, Supabase and RevenueCat is encrypted in transit (HTTPS).
           Players can't read or change Brick Rivals's database tables directly; every change goes through server
           functions that check who is asking, and trophies are worked out on the server. Live duel messages travel on a
-          channel named after a random match ID that only the two players are given, and they aren't stored. We don't
+          channel named after a random match ID that only the two players are given, and they aren't stored. SkyShot
+          works the same way: its tables are closed to players, ranks and league points are worked out on the server,
+          and its match and party channels are private to the players in them (HTTPS and secure WebSockets). We don't
           collect passwords or payment details, and only we can access the services' admin consoles.
         </p>
         <p>
@@ -1013,7 +1199,8 @@
           <strong>Right to object.</strong> You can object at any time to how we use your information based on our
           legitimate interests, including Brick Rivals's online profile. To object, delete your online profile in the
           game (Settings, then Delete online profile). Brick Rivals then stays offline until you choose to play online
-          again. You can also email us.
+          again. You can also email us. For SkyShot, delete your online profile in the game (Play Online, the profile
+          button, then Delete account); SkyShot then goes online again only if you open Play Online.
         </p>
         <p>
           If you live in a US state with a privacy law, you have the right to know what personal information we hold, to
@@ -1023,10 +1210,11 @@
         </p>
         <p>
           In the last 12 months the games have collected: identifiers (advertising ID and app set ID, or on iPhone the
-          IDFA if you allow tracking and the identifier for vendors; IP address and, for Brick Rivals online players, a
-          sign-in ID and player name); internet or other network activity (interactions with the games and ads);
-          approximate location worked out from your IP address; and Brick Rivals game records (scores, trophies, duels
-          and ghost runs). They come from you and your device. Purposes, recipients and retention are in sections 4 to
+          IDFA if you allow tracking and the identifier for vendors; IP address and, for Brick Rivals and SkyShot online
+          players, a sign-in ID and player or pilot name); internet or other network activity (interactions with the
+          games and ads); approximate location worked out from your IP address (for ads only; never for SkyShot's online
+          profile); and Brick
+          Rivals and SkyShot game records (scores, trophies, ratings, league points, duels, matches and ghost runs). They come from you and your device. Purposes, recipients and retention are in sections 4 to
           10. The games are made for players aged 16 and over, and we don't knowingly sell or share the personal
           information of consumers under 16.
         </p>
@@ -1034,7 +1222,9 @@
         <p>
           Email <a href="mailto:noctizzle@gmail.com">noctizzle@gmail.com</a>. The quickest way to delete Brick Rivals's
           online profile is in the game, and it is deleted automatically within 30 days of the last time the game
-          connected to it. Because the games don't use accounts with an email address, we may ask for details that help
+          connected to it. The same goes for SkyShot's online profile, deleted automatically 30 days after you last
+          play online (<a href="#skyshot-delete">how to delete it</a>). Because the games don't use accounts with an
+          email address, we may ask for details that help
           us find your information. For Daisy Grid, Pour Palette, Word Grove and Woolly Logic we hold no information
           about you ourselves, apart from a Remove Ads purchase record at RevenueCat if you bought it (<a
             href="#purchases"
@@ -1072,6 +1262,14 @@
           If you're under 18: Brick Rivals only goes online if you choose to, your profile uses a random name rather
           than your real one, and you can delete it at any time in Settings. You can say no to personalised ads in the
           consent message or later in Privacy Choices, and you can still play everything.
+        </p>
+        <p>
+          SkyShot is rated for ages 13 and over on the App Store and is not directed at children. We don't knowingly
+          collect personal information from anyone under 13; if you believe a child under 13 has a SkyShot online
+          profile, email us and we will delete it. If you're under 18: SkyShot only goes online if you tap Play
+          Online, its only chat is eight fixed quick-chat lines, other players see your pilot name (so don't use your
+          real name), and you can delete your online profile at any time in the game. You can say no to personalised
+          ads in Google's consent message or later in Privacy options, and you can still play everything.
         </p>
 
         <h2 id="website">14. This website</h2>
